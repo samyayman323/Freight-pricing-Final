@@ -1,0 +1,4 @@
+deploy/
+.claude/
+*.json.bak
+_tmp/
